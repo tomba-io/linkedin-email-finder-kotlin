@@ -1,0 +1,8 @@
+# secrets
+.env
+
+# VHS demo
+docs/demo.gif
+
+# Kotlin
+*.jar
